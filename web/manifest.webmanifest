@@ -1,0 +1,16 @@
+{
+  "name": "日課 Nikka — JLPT N5 Daily Practice",
+  "short_name": "日課",
+  "description": "Fast, structured JLPT N5 practice with streaks, spaced repetition and boss levels.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#3b5bdb",
+  "theme_color": "#3b5bdb",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

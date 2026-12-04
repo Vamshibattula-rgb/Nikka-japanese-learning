@@ -1,0 +1,6 @@
+{
+  "appId": "app.nikka.jlpt",
+  "appName": "日課",
+  "webDir": "web",
+  "server": { "androidScheme": "https" }
+}
